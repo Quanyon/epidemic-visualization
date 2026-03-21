@@ -1,0 +1,35 @@
+# 数据文件（根据需要可以保留或移除）
+data/
+
+# 输出文件（生成的图片）
+output/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# Streamlit 缓存
+.streamlit/
+.steamlit/
+
+# IDE 和工具
+.kiro/
+.workbuddy/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
